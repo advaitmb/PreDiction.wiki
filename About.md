@@ -1,5 +1,0 @@
-This is the wiki for PreDiction -- 
-Our research project wehre to try and understand how do langauge models affect our writing process. Next phrase suggestions are getting widely adopted as a step towards AI augmented human witing. These systems are the successors of next word suggestion sustems found on smartphine keyboards, but are much more sophescticated in terms oif technology (use of transformers for generating phrases as opposed to n-gram models) potentially have a possibility of changing how people write and what they write. Considering the potential implications this technlogy can have in the field of writing research, HCI, authorship, philosophy and CS, we believe it is important to study its effects on human writing processes and product.
-
-**In this wiki, we will try to document our whole research process. We will have pages/sections for literature that we review for this study, progressive versions of the protocol for the experiemnt, Progressive versions of out codebook and methods of anaysis.**
-
